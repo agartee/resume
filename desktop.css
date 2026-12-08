@@ -15,18 +15,17 @@
     }
 
     .avatar-container {
-        display: flex;
-        justify-content: center;
-        align-items: center;
         height: var(--info-width);
         width: var(--info-width);
     }
 
     .avatar {
-        height: calc(100% - (var(--avatar-border-width) * 2) - (var(--avatar-padding) * 2));
-        width: calc(100% - (var(--avatar-border-width) * 2) - (var(--avatar-padding) * 2));
-        border: var(--avatar-border-width) solid var(--avatar-border-color);
-        border-radius: 50%;
+        display: block;
+        height: 100%;
+        width: 100%;
+        /* fade the bottom of the photo into the side panel */
+        -webkit-mask-image: linear-gradient(to bottom, black 65%, transparent);
+        mask-image: linear-gradient(to bottom, black 65%, transparent);
     }
 
     .title-section,

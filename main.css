@@ -2,14 +2,11 @@
     --font-family: Calibri, Candara, Segoe, "Segoe UI", Optima, Arial, sans-serif;
     --font-size: 16px;
     --primary-color: white;
-    --secondary-color: #22577A;
+    --secondary-color: #2A292D;
     --tertiary-color: #1C1018;
     --primary-text-color: #000000;
     --secondary-text-color: #ffffff;
     --tertiary-text-color: #22577A;
-    --avatar-border-width: 25px;
-    --avatar-padding: 40px;
-    --avatar-border-color: white;
     --margin-small: 8px;
     --margin-large: 24px;
 }
