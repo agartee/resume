@@ -12,11 +12,15 @@
         height: 100%;
         width: var(--info-width);
         background-color: var(--secondary-color);
+        overflow-x: hidden;
+        overflow-y: auto;
+        scrollbar-width: thin;
+        scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
     }
 
     .avatar-container {
-        height: var(--info-width);
-        width: var(--info-width);
+        /* stays square when the panel's scrollbar takes up some width */
+        aspect-ratio: 1;
     }
 
     .avatar {
@@ -28,9 +32,29 @@
         mask-image: linear-gradient(to bottom, black 65%, transparent);
     }
 
-    .title-section,
-    .personal-links-section li, .about-section {
+    /* side panel spacing, kept tight enough to fit a 1080px-tall monitor without scrolling */
+    .title-section {
+        margin: var(--margin-small) var(--margin-large) var(--margin-large);
+    }
+
+    .title-section h1 {
+        margin: 0 0 4px;
+    }
+
+    .personal-links-section li {
+        margin: 16px var(--margin-large);
+    }
+
+    .about-section {
         margin: var(--margin-large);
+    }
+
+    .about-section h2 {
+        margin: 0 0 var(--margin-small);
+    }
+
+    .about-section p {
+        margin: 0;
     }
 
     .personal-links-section .svg {
